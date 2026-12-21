@@ -248,6 +248,7 @@
       <a href="#how-it-works">How It Works</a>
       <a href="#app-library">App Suite</a>
       <a href="#container">Live Container</a>
+      <a href="#apple-tv">Apple TV / tvOS</a>
       <a href="https://github.com/Navuryx/navuryx-ios-tool" target="_blank">GitHub</a>
     </nav>
   </header>
@@ -258,6 +259,8 @@
         <span>⚡ Direct PC-to-Phone Pairing</span>
         <span>•</span>
         <span>Built-in Live Container</span>
+        <span>•</span>
+        <span>Apple TV / tvOS Wireless Sideloading</span>
       </div>
       <h1>Sideload & Run iOS Apps<br>Without Limits.</h1>
       <p>No Mac required. Sideload, sign with your free Apple ID, auto-refresh every 7 days, and bypass the 3-app personal limit with Navuryx Container.</p>
@@ -430,7 +433,7 @@
       </section>
 
       <!-- Live Container Guide -->
-      <section id="container" class="card">
+      <section id="container" class="card" style="margin-bottom: 3.5rem;">
         <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">How Navuryx Live Container Bypasses the 3-App Limit</h2>
         <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Apple restricts free developer accounts to 3 active app slots per device. Navuryx Container acts as a micro-OS inside 1 slot.</p>
         
@@ -446,6 +449,27 @@
           <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); border-radius: 12px; padding: 1.25rem;">
             <h4 style="font-weight: 700; font-size: 1rem; margin-bottom: 0.3rem;">Auto 7-Day Refresh</h4>
             <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.45;">The PC background daemon silently renews certificates before expiration over local Wi-Fi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Apple TV / tvOS Wireless Sideloading Guide -->
+      <section id="apple-tv" class="card">
+        <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Wireless Apple TV (tvOS) Sideloading</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Apple TV 4K models have no USB port. Navuryx iOS Tool includes native wireless Remote Pairing, TLS-PSK CDTunnel, and dedicated tvOS provisioning profile generation.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
+          <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); border-radius: 12px; padding: 1.25rem;">
+            <h4 style="font-weight: 700; font-size: 1rem; margin-bottom: 0.3rem;">1. Open Pairing on Apple TV</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.45;">On your Apple TV, open <strong>Settings &rarr; Remotes and Devices &rarr; Remote App and Devices</strong>.</p>
+          </div>
+          <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); border-radius: 12px; padding: 1.25rem;">
+            <h4 style="font-weight: 700; font-size: 1rem; margin-bottom: 0.3rem;">2. Scan &amp; Enter 6-Digit PIN</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.45;">In Navuryx iOS Tool, go to <strong>Tools &rarr; Scan for Apple TVs</strong>, click <strong>Pair Wireless</strong>, and enter the 6-digit code shown on your TV.</p>
+          </div>
+          <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); border-radius: 12px; padding: 1.25rem;">
+            <h4 style="font-weight: 700; font-size: 1rem; margin-bottom: 0.3rem;">3. Sign &amp; Sideload tvOS IPAs</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.45;">Add any tvOS <code>.ipa</code> or <code>.tipa</code> on the <strong>Apps</strong> tab and click <strong>Install</strong>—signed with genuine tvOS profiles and pushed over Wi-Fi!</p>
           </div>
         </div>
       </section>
